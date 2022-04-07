@@ -1,9 +1,9 @@
-# ** Creación de Modelos **
+#  **Creación de Modelos**
 
 Para crear un nuevo modelo en la app se debe seguir las siguientes recomendaciones:
-* 1. Crear una migración de la tabla, para ello se debe ejecutar `php artisan make:migration {nombre de la migración}` el nombre de la migración debe tener la estructura {comando}_{nombre}_table (ejemplo create_users_table, alter_users_table) el nombre de la tabla debe ser siempre en plural, ejemplo de uso del comando `php artisan make:migration create_users_table`.
-* 2. Crear el modelo ejecutando `php artisan make:model {nombre_modelo}` el nombre del modelo debe ser en singular y en PascalCase, ejemplo de uso: `php artisan make:model User`
-* 3. Cada modelo debe tener un comentario donde se especifiquen sus atributos, además de que cada atributo debe tener su respectivo setter y getter como se ejemplifica en la siguiente imagen: 
+1. Crear una migración de la tabla, para ello se debe ejecutar `php artisan make:migration {nombre de la migración}` el nombre de la migración debe tener la estructura {comando}_{nombre}_table (ejemplo create_users_table, alter_users_table) el nombre de la tabla debe ser siempre en plural, ejemplo de uso del comando `php artisan make:migration create_users_table`.
+2. Crear el modelo ejecutando `php artisan make:model {nombre_modelo}` el nombre del modelo debe ser en singular y en PascalCase, ejemplo de uso: `php artisan make:model User`
+3. Cada modelo debe tener un comentario donde se especifiquen sus atributos, además de que cada atributo debe tener su respectivo setter y getter como se ejemplifica en la siguiente imagen: 
 ![image](https://user-images.githubusercontent.com/53194376/162271573-984dc382-cdc3-470b-8bd6-a852b96c87a6.png)
 ![image](https://user-images.githubusercontent.com/53194376/162271624-623e0d35-e8b8-451f-b084-7d7800c74b7e.png)
 
