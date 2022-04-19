@@ -1,4 +1,4 @@
-#  **Creación de Modelos**
+#  **Modelos**
 
 Para crear un nuevo modelo en la app se debe seguir las siguientes recomendaciones:
 1. Crear una migración de la tabla, para ello se debe ejecutar `php artisan make:migration {nombre de la migración}` el nombre de la migración debe tener la estructura {comando}_{nombre}_table (ejemplo create_users_table, alter_users_table) el nombre de la tabla debe ser siempre en plural, ejemplo de uso del comando `php artisan make:migration create_users_table`.
@@ -9,9 +9,13 @@ Para crear un nuevo modelo en la app se debe seguir las siguientes recomendacion
 
 Se debe tener en cuenta que los modelos solo deben ser creados en la carpeta de modelos la cual se encuentra en /app/Models así cualquier modelo de la app siempre se encontrará en esta caperta, para el caso de las migraciones estás son creadas en /database/migrations
 
-# **Creacion de Controladores**
+# **Controladores**
 
 Los controladores deben ser creados en la carpeta dentro de app/Http/Controllers, aqui se encuentran todos los controladores, si hacen parte de un módulo especifico se debe crear una carpeta, en el caso del panel de admin se tiene los controladores relacionados a este modulo allí, para crear un controlador se puede usar el siguiente comando: `php artisan make:controller {Nombre}` el nombre debe estar en CamelCase.
+
+Los métodos dentro de los controladores debe ser bien nombrados, según las recomendaciones del Libro código Limpio, donde cada método debe ser especifico sobre lo que hace, por ejemplo si tengo mi controlador ProductoController, y tengo un método llamado mostrarObjeto, debo cambiar su nombre a mostrarProducto, o simplemente mostrar, ya que la palabra Objeto no me hace referencia a nada en especifico y puede generar confusiones para nuevos programadores.
+
+
 
 # **Vistas**
 Las vistas se deben mantener dentro de resources/views/ cada vista debe estar dentro de una subcarpeta que representa el controlador que la utlizará, ejemplo si tengo la vista para crear un producto, y mi controlador se llama ProductoController, entonces mi vista debe estar dentro de la subcarpeta producto dentro de views, así entonces yo tendría mi archivo crear.blade.php en la siguiente ruta `resources/views/producto/create.blade.php` así mismo las vistas relacionadas con el producto, como detalle, lista de productos, entre otros elementos debe estar dentro de la misma carpeta.
