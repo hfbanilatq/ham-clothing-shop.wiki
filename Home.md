@@ -18,7 +18,8 @@ Admin:
 
 Modelo de clases:
 
-![image](https://user-images.githubusercontent.com/53194376/160925232-31e521c2-9119-4d46-9089-6a9562d95b20.png)
+![image](https://user-images.githubusercontent.com/53051425/164103910-6bf5549a-4d2a-42e0-844c-0a4424c939fc.png)
+
 
 Modelo de paquetes
 
