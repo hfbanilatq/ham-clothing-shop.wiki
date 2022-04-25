@@ -20,7 +20,11 @@ Los métodos dentro de los controladores debe ser bien nombrados, según las rec
 # **Vistas**
 Las vistas se deben mantener dentro de resources/views/ cada vista debe estar dentro de una subcarpeta que representa el controlador que la utlizará, ejemplo si tengo la vista para crear un producto, y mi controlador se llama ProductoController, entonces mi vista debe estar dentro de la subcarpeta producto dentro de views, así entonces yo tendría mi archivo crear.blade.php en la siguiente ruta `resources/views/producto/create.blade.php` así mismo las vistas relacionadas con el producto, como detalle, lista de productos, entre otros elementos debe estar dentro de la misma carpeta.
 
-Las vistas no pueden contener código PHP,bajo ninguna circunstancia se debe añadir código php. Se debe seguir la sintaxis para la interpolación de datos, y uso de variables, cada que yo llame una variable de una clase que me entra por parametro a la vista debo usar su getter especifico y no acceder a los atributos por otros medios distintos a su setter y getter.
+Las vistas no pueden contener código PHP,bajo ninguna circunstancia se debe añadir código php. Se debe seguir la sintaxis para la interpolación de datos, y uso de variables, cada que yo llame una variable de una clase que me entra por parámetro a la vista debo usar su getter especifico y no acceder a los atributos por otros medios distintos a su setter y getter.
+
+En las vistas no pueden haber textos quedamos, todo tipo de texto se debe poner haciendo uso LANG.
+
+Los diferentes archivos se deben encontrar bien indentados para facilitar la lectura.
 
 
 
