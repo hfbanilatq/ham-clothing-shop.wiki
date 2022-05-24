@@ -21,10 +21,10 @@ Modelo de clases:
 ![image](https://user-images.githubusercontent.com/53194376/165041285-dd994178-3e33-4b2f-a783-a02b7bb7af12.png)
 
 
-Modelo de paquetes
+Modelo de Arquitectura
 
  
-![image](https://user-images.githubusercontent.com/53194376/160927234-582af077-bf62-49a8-a198-6b4f89da997f.png)
+![image](https://user-images.githubusercontent.com/53051425/169925392-cf4de2da-8bc9-4c38-afed-43a3424aa8df.png)
 
 
 
