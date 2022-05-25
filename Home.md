@@ -18,13 +18,13 @@ Admin:
 
 Modelo de clases:
 
-![image](https://user-images.githubusercontent.com/53194376/165041285-dd994178-3e33-4b2f-a783-a02b7bb7af12.png)
+![image](https://user-images.githubusercontent.com/53051425/170284493-cda4fbba-d79a-4d70-9fda-88b87b5b8c4e.png)
 
 
 Modelo de Arquitectura
 
  
-![image](https://user-images.githubusercontent.com/53051425/169927315-3e0aa550-bda7-4f57-ab8e-1b4e4f5d62aa.png)
+![image](https://user-images.githubusercontent.com/53051425/170279142-7bbc008a-539d-487d-bc55-8c0d067df487.png)
 
 
 
