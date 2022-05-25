@@ -24,7 +24,7 @@ Modelo de clases:
 Modelo de Arquitectura
 
  
-![image](https://user-images.githubusercontent.com/53051425/170279142-7bbc008a-539d-487d-bc55-8c0d067df487.png)
+![image](https://user-images.githubusercontent.com/53051425/170284611-0a021e21-84f2-4926-9b06-3b2bdc7d1b25.png)
 
 
 
