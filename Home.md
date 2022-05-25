@@ -16,9 +16,9 @@ Pruductos:
 Admin: 
     En el panel de admin se encuentras las funcionalidades que solo puede hacer un usuario cuyo rol sea admin, tales como crear productos, metas y categorias de producto.
 
-Modelo de clases:
+Modelo de Clases:
 
-![image](https://user-images.githubusercontent.com/53051425/170284493-cda4fbba-d79a-4d70-9fda-88b87b5b8c4e.png)
+![image](https://user-images.githubusercontent.com/53051425/170288444-cb7f8a28-c882-49ab-b468-fa9826809783.png)
 
 
 Modelo de Arquitectura
